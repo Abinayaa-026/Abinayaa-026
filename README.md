@@ -9,6 +9,7 @@ Computer Science Engineering graduate with Honours in Artificial Intelligence an
 - 📊 Previously built a Power BI dashboard during my Data Analytics internship
 - 📫 Reach me at [abinayamcse2026@gmail.com](mailto:abinayamcse2026@gmail.com)
 - 🔗 [GitHub](https://github.com/Abinayaa-026)
+- 🔗 [LinkedIn](https://linkedin.com/in/abinaya-mahendiran-452662264)
 
 ## Skills
 
@@ -21,6 +22,7 @@ Computer Science Engineering graduate with Honours in Artificial Intelligence an
 ## Featured projects
 
 - **Car Rental Website** — Responsive vehicle browsing experience with JavaScript interactions and a WhatsApp enquiry feature.
+- **Car Rental & Fleet Management System** — Core Java console application for vehicle, customer and booking management.
 - **Lifestyle & Sleep Pattern Dashboard** — Power BI dashboard exploring lifestyle habits, sleep duration and sleep quality.
 
 ## Experience

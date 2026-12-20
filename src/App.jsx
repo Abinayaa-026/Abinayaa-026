@@ -51,9 +51,21 @@ const projects = [
     stack: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Git"],
     mark: "CR",
     className: "project-card--coral",
+    url: "https://github.com/Abinayaa-026/CarRentals_Projects",
   },
   {
     number: "02",
+    category: "Core Java",
+    title: "Car rental & fleet management system",
+    description:
+      "A console application for managing vehicles, customers, bookings and fleet operations with pricing updates, availability tracking and rental cost calculation.",
+    stack: ["Java", "OOP", "ArrayList", "Collections", "Exception handling"],
+    mark: "FM",
+    className: "project-card--lime",
+    url: "https://github.com/Abinayaa-026?tab=repositories",
+  },
+  {
+    number: "03",
     category: "Data analytics",
     title: "Lifestyle & sleep pattern dashboard",
     description:
@@ -61,6 +73,7 @@ const projects = [
     stack: ["Power BI", "SQL", "Excel", "Data cleaning"],
     mark: "LS",
     className: "project-card--blue",
+    url: "https://github.com/Abinayaa-026?tab=repositories",
   },
 ];
 
@@ -112,7 +125,7 @@ const education = [
     qualification: "Secondary · Class 10",
     detail: "",
     institution: "St. Antony's Higher Secondary School",
-    result: "85.2%",
+    result: "85%",
   },
 ];
 
@@ -304,6 +317,17 @@ function App() {
                         <div className="road-line" />
                         <div className="project-art__badge">DRIVE YOUR WAY</div>
                       </>
+                    ) : project.number === "02" ? (
+                      <>
+                        <div className="java-terminal">
+                          <div className="java-terminal__top"><i /><i /><i /></div>
+                          <span><b>fleet</b>.registerVehicle();</span>
+                          <span><b>booking</b>.calculateCost();</span>
+                          <span><b>vehicle</b>.updateAvailability();</span>
+                          <span className="java-terminal__prompt">$ <i /></span>
+                        </div>
+                        <div className="project-art__badge">FLEET CONTROL</div>
+                      </>
                     ) : (
                       <>
                         <div className="chart-card">
@@ -330,12 +354,12 @@ function App() {
                   </div>
                   <a
                     className="project-card__link"
-                    href="https://github.com/Abinayaa-026?tab=repositories"
+                    href={project.url}
                     target="_blank"
                     rel="noreferrer"
-                    aria-label={`Browse repositories for ${project.title}`}
+                    aria-label={`View repository for ${project.title}`}
                   >
-                    Browse repositories <ArrowIcon diagonal />
+                    View repository <ArrowIcon diagonal />
                   </a>
                 </div>
               </article>
@@ -393,8 +417,8 @@ function App() {
           <div className="certification">
             <span className="certification__icon" aria-hidden="true">✳</span>
             <div>
-              <span className="eyebrow">CERTIFICATION</span>
-              <h3>Data Analytics Internship Certificate</h3>
+              <span className="eyebrow">PRACTICAL EXPERIENCE</span>
+              <h3>Data Analytics Intern</h3>
               <p>DVein Innovations Pvt. Ltd. <span>·</span> September – October 2025</p>
             </div>
             <span className="certification__type">INTERNSHIP</span>
@@ -414,6 +438,9 @@ function App() {
             <a href="tel:+919342806078">+91 93428 06078</a>
             <a href="https://github.com/Abinayaa-026" target="_blank" rel="noreferrer">
               GitHub <ArrowIcon diagonal />
+            </a>
+            <a href="https://linkedin.com/in/abinaya-mahendiran-452662264" target="_blank" rel="noreferrer">
+              LinkedIn <ArrowIcon diagonal />
             </a>
             <span>Chennai, Tamil Nadu, India</span>
           </div>
